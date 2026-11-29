@@ -12,3 +12,8 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 .env
+
+# Local research notes
+/docs/PROJECT_COMPLETE_GUIDE.md
+/docs/PROJECT_INTERVIEW_CHEATSHEET.md
+/docs/IMPLEMENTATION_PROGRESS.md
