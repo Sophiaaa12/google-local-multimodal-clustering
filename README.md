@@ -29,6 +29,8 @@ Do not commit raw data, processed reviews, sample images, or personal identifier
 
 ## Pipeline and results
 
+See the [Results Summary](results/RESULTS_SUMMARY.md) for the main findings and where to find the generated outputs.
+
 Step numbers describe the research workflow. Script numbers follow the order in which scripts were added.
 
 | Step | What we did | Result |
