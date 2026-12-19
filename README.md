@@ -77,3 +77,7 @@ The project has produced and tested features for a future neighborhood typology.
 ## Attribution
 
 If using this dataset, cite the two papers specified by its authors on the source page (UCTopic, ACL 2022; Personalized Showcases, SIGIR 2023). Check dataset and image usage rights before redistribution.
+
+### Score validation
+
+[New York validation results](results/SCORE_VALIDATION.md) cover model-blinded review coding, anchor sensitivity, three statewide samples and Social Capital Atlas comparisons. Independent human validation remains open.
